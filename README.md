@@ -408,11 +408,11 @@ REDIS_URL=
 
 ## 👨‍💻 Author
 
-**Harikaran C**
+**Buvan Sathrock M**
 
 B.Tech Information Technology
 
 SSN College of Engineering
 
-GitHub: https://github.com/Harikaran14
+GitHub: https://github.com/buvan45
 
